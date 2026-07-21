@@ -10,7 +10,7 @@ pub fn main(input: String) -> String {
   |> list.fold(from: 0, with: fn(sum, range) {
     let assert Ok(#(from, to)) = range |> string.split_once(on: "-")
 
-    list.range(from |> u.int, to |> u.int)
+    u.range(from |> u.int, to |> u.int)
     |> list.fold(from: 0, with: fn(acc, id) {
       use <- bool.guard(when: id < 10, return: acc)
 
@@ -18,7 +18,7 @@ pub fn main(input: String) -> String {
       let length = id_string |> string.byte_size
 
       let is_invalid = {
-        list.range(from: 1, to: length / 2)
+        u.range(from: 1, to: length / 2)
         |> list.any(satisfying: fn(sequence_length) {
           use <- bool.guard(when: length % sequence_length != 0, return: False)
 

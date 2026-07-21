@@ -10,7 +10,7 @@ pub fn main(input: String) -> String {
   |> list.fold(from: 0, with: fn(sum, range) {
     let assert Ok(#(from, to)) = range |> string.split_once(on: "-")
 
-    list.range(from |> u.int, to |> u.int)
+    u.range(from |> u.int, to |> u.int)
     |> list.fold(from: 0, with: fn(acc, id) {
       let id_string = id |> int.to_string
       let length = id_string |> string.byte_size

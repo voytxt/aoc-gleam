@@ -65,3 +65,11 @@ pub fn return_on_error(
     Error(Nil) -> on_error
   }
 }
+
+pub fn range(from from: Int, to to: Int) -> List(Int) {
+  // assert from < to as "Failed `from < to` check!"
+
+  int.range(from: to, to: from - 1, with: [], run: fn(acc, x) {
+    acc |> list.prepend(x)
+  })
+}
