@@ -2,6 +2,8 @@ import aoc_2026/day01_1
 import aoc_2026/day01_2
 import aoc_2026/day02_1
 import aoc_2026/day02_2
+import aoc_2026/day03_1
+import aoc_2026/day03_2
 import simplifile
 
 pub fn day01_test() {
@@ -14,4 +16,10 @@ pub fn day02_test() {
   let assert Ok(input) = simplifile.read("input_2026/day02.txt")
   assert input |> day02_1.main == "3368"
   assert input |> day02_2.main == "5629"
+}
+
+pub fn day03_test() {
+  let assert Ok(input) = simplifile.read("input_2026/day03.txt")
+  assert input |> day03_1.main == "380"
+  assert input |> day03_2.main == "1980"
 }
