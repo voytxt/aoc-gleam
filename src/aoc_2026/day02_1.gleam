@@ -14,7 +14,7 @@ pub fn distance(from: Int, to: Int) -> Int {
 
 pub fn main(input: String) -> String {
   input
-  |> string.split(on: "")
+  |> string.to_graphemes
   |> list.prepend("r")
   |> list.map(fn(char) {
     case char {
