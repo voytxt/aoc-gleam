@@ -10,7 +10,7 @@ Click on the ✅s to view the code for each day!
 |  2  | [✅](./src/aoc_2025/day02_1.gleam) [✅](./src/aoc_2025/day02_2.gleam) | [✅](./src/aoc_2026/day02_1.gleam) [✅](./src/aoc_2026/day02_2.gleam) |
 |  3  | [✅](./src/aoc_2025/day03_1.gleam) [✅](./src/aoc_2025/day03_2.gleam) | [✅](./src/aoc_2026/day03_1.gleam) [✅](./src/aoc_2026/day03_2.gleam) |
 |  4  | [✅](./src/aoc_2025/day04_1.gleam) [✅](./src/aoc_2025/day04_2.gleam) | [✅](./src/aoc_2026/day04_1.gleam) [✅](./src/aoc_2026/day04_2.gleam) |
-|  5  | [✅](./src/aoc_2025/day05_1.gleam) [✅](./src/aoc_2025/day05_2.gleam) |                                                                       |
+|  5  | [✅](./src/aoc_2025/day05_1.gleam) [✅](./src/aoc_2025/day05_2.gleam) | [✅](./src/aoc_2026/day05_1.gleam) [✅](./src/aoc_2026/day05_2.gleam) |
 |  6  | [✅](./src/aoc_2025/day06_1.gleam) [✅](./src/aoc_2025/day06_2.gleam) |                                                                       |
 |  7  | [✅](./src/aoc_2025/day07_1.gleam) [✅](./src/aoc_2025/day07_2.gleam) |                                                                       |
 |  8  | [✅](./src/aoc_2025/day08_1.gleam) [✅](./src/aoc_2025/day08_2.gleam) |                                                                       |
